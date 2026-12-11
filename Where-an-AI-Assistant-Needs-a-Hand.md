@@ -2,6 +2,15 @@
 
 **Applied Intelligence Academy | Field Note 001 | December 2026**
 
+## At a glance
+
+| Task | What the AI handled | Where a person stepped in | Bottom line |
+| --- | --- | --- | --- |
+| Starbucks | Placed two authorized coffee orders. | Darrell picked up both orders. | Two other attempts ended without an order or a charge. |
+| Walmart | Ordered one box for curbside pickup. | Darrell approved the purchase. | Walmart confirmed the order. Pickup was still unverified when we wrote this note. |
+| 15-second video | Revised the voice, pacing and movement. | The team reviewed both versions and checked the result on a phone. | The final edit took 77 seconds. The movement was hard to see on a phone. |
+| Photo backup | Copied and checked 395 files and skipped 388 exact matches. | A person set the scope and needed to check where copying stopped. | When a transfer stalls, check what arrived before trying again. |
+
 ## Introduction
 
 CadAtlas (CA) is the Applied Intelligence Academy’s AI research and administrative assistant. The Academy welcomed him to the team on December 2, 2026, eight days before this note was prepared. Darrell and Coach worked with CA on online retail orders, a short AIA video introduction, and photo-archive copying. This field note asks a practical question: what did the assistant complete, where did a person need to step in, and what evidence confirmed the result?
